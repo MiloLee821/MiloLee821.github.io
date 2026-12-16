@@ -313,6 +313,7 @@ section { padding: 72px 0; }
 
 .lang-dot.py { background: #3572a5; }
 .lang-dot.git { background: #f1502f; }
+.lang-dot.sol { background: #aa6746; }
 
 .proj-card h3 { font-size: 18px; font-weight: 700; margin-bottom: 8px; }
 
@@ -485,6 +486,22 @@ html.js .reveal.in { opacity: 1; transform: none; }
     </div>
 
     <div class="proj-grid">
+      <article class="proj-card reveal">
+        <div class="proj-top">
+          <div class="proj-lang"><span class="lang-dot sol"></span><span>Solidity</span></div>
+          <span class="chip">主项目</span>
+        </div>
+        <h3>物业投诉存证系统</h3>
+        <p>
+          基于区块链的物业服务投诉与处理记录存证 DApp。合约实现投诉状态机与处理留痕，
+          链上只存内容哈希、正文存链下，19 个测试覆盖权限、状态机边界与篡改检测。
+        </p>
+        <div class="proj-foot">
+          <a class="proj-link" href="https://github.com/MiloLee821/property-complaint-dapp" target="_blank" rel="noopener">查看源码 →</a>
+          <span class="chip">Solidity + Hardhat</span>
+        </div>
+      </article>
+
       <article class="proj-card reveal">
         <div class="proj-top">
           <div class="proj-lang"><span class="lang-dot py"></span><span>Python</span></div>
